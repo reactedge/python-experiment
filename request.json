@@ -1,0 +1,10 @@
+{
+    "message": [
+        {
+            "role": "user",
+            "content": "How does ReactEdge integrate with Magento?"
+        }
+    ],
+    "user_id": "user-123",
+    "max_tokens": 500
+}
